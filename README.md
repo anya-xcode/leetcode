@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/anya-xcode/leetcode/tree/master/0001-two-sum) |
+| [0141-linked-list-cycle](https://github.com/anya-xcode/leetcode/tree/master/0141-linked-list-cycle) |
 | [0496-next-greater-element-i](https://github.com/anya-xcode/leetcode/tree/master/0496-next-greater-element-i) |
 ## Two Pointers
 |  |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/anya-xcode/leetcode/tree/master/0075-sort-colors) |
 | [0086-partition-list](https://github.com/anya-xcode/leetcode/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/anya-xcode/leetcode/tree/master/0088-merge-sorted-array) |
+| [0141-linked-list-cycle](https://github.com/anya-xcode/leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/anya-xcode/leetcode/tree/master/0143-reorder-list) |
 ## Sorting
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0086-partition-list](https://github.com/anya-xcode/leetcode/tree/master/0086-partition-list) |
+| [0141-linked-list-cycle](https://github.com/anya-xcode/leetcode/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/anya-xcode/leetcode/tree/master/0143-reorder-list) |
 ## Stack
 |  |
@@ -86,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/anya-xcode/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/anya-xcode/leetcode/tree/master/0503-next-greater-element-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/anya-xcode/leetcode/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
